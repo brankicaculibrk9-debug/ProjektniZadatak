@@ -1,0 +1,3 @@
+﻿  ProjektniZadatak.c
+C:\Users\brank\OneDrive\Desktop\Projektni Zadatak-Principi Programiranja\ProjektniZadatak\ProjektniZadatak\ProjektniZadatak.c(40,8): warning C4244: 'function': conversion from 'time_t' to 'unsigned int', possible loss of data
+  ProjektniZadatak.vcxproj -> C:\Users\brank\OneDrive\Desktop\Projektni Zadatak-Principi Programiranja\ProjektniZadatak\x64\Debug\ProjektniZadatak.exe
